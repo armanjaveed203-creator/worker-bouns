@@ -1,0 +1,13 @@
+def employeebonus():
+    employeename = input("Enter employee name: ")
+    salary = int(input("Enter your salary: "))
+
+    bonus = salary * 20 / 100
+    totalsalary = salary + bonus
+
+    print("Employee Name:", employeename)
+    print("Salary:", salary)
+    print("Bonus:", bonus)
+    print("Total Salary:", totalsalary)
+
+employeebonus()
